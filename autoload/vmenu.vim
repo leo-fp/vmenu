@@ -163,35 +163,35 @@ endfunction
 " color
 "-------------------------------------------------------------------------------
 if s:colorscheme == 'light'
-    hi! VmenuBg guifg=#000000 guibg=#cccccc
-    hi! VmenuSelect guibg=#000000 guifg=#cccccc
-    hi! VmenuDesc guifg=#465967
-    hi! VmenuSepLine guifg=#bfbfbf
-    hi! VmenuGroupName guifg=#9d9d9d
-    hi! VmenuLeftBorder guifg=#c2c2c2
-    hi! VmenuLeftBorderSelect guibg=#000000 guifg=#c2c2c2
-    hi! VmenuInactive guifg=#b3afaf
-    hi! VmenuHotkey gui=underline guifg=#000000
-    hi! VmenuSelectedHotkey gui=underline guibg=#000000 guifg=#cccccc
-    hi! VmenuInactiveHotKey gui=underline guifg=#b3afaf
-    hi! VmenuScrollbar guibg=#4D4D4F guifg=#4D4D4F
-    hi! VmenuDocWindowScrollbar guibg=#dddddd guifg=#dddddd " thumb highlight
-    hi! VmenuDocWindow guifg=#5e5e5e guibg=#f2f2f2
+    hi default VmenuBg guifg=#000000 guibg=#cccccc
+    hi default VmenuSelect guibg=#000000 guifg=#cccccc
+    hi default VmenuDesc guifg=#465967
+    hi default VmenuSepLine guifg=#bfbfbf
+    hi default VmenuGroupName guifg=#9d9d9d
+    hi default VmenuLeftBorder guifg=#c2c2c2
+    hi default VmenuLeftBorderSelect guibg=#000000 guifg=#c2c2c2
+    hi default VmenuInactive guifg=#b3afaf
+    hi default VmenuHotkey gui=underline guifg=#000000
+    hi default VmenuSelectedHotkey gui=underline guibg=#000000 guifg=#cccccc
+    hi default VmenuInactiveHotKey gui=underline guifg=#b3afaf
+    hi default VmenuScrollbar guibg=#4D4D4F guifg=#4D4D4F
+    hi default VmenuDocWindowScrollbar guibg=#dddddd guifg=#dddddd " thumb highlight
+    hi default VmenuDocWindow guifg=#5e5e5e guibg=#f2f2f2
 else
-    hi! VmenuBg guifg=#BEC0C6 guibg=#2B2D30
-    hi! VmenuSelect guibg=#2E436E guifg=#BCBCAC
-    hi! VmenuDesc guifg=#465967
-    hi! VmenuSepLine guifg=#393B3F
-    hi! VmenuGroupName guifg=#5d5e60
-    hi! VmenuLeftBorder guifg=#323232
-    hi! VmenuLeftBorderSelect guibg=#2E436E guifg=#323232
-    hi! VmenuInactive guifg=#4D5360
-    hi! VmenuHotkey gui=underline guifg=#BEC0C6
-    hi! VmenuSelectedHotkey gui=underline guibg=#2E436E guifg=#BEC0C6
-    hi! VmenuInactiveHotKey gui=underline guifg=#4D5360
-    hi! VmenuScrollbar guibg=#4D4D4F guifg=#4D4D4F
-    hi! VmenuDocWindowScrollbar guibg=#67676A guifg=#67676A " thumb highlight
-    hi! VmenuDocWindow guifg=#BEC0C6 guibg=#565656
+    hi default VmenuBg guifg=#BEC0C6 guibg=#2B2D30
+    hi default VmenuSelect guibg=#2E436E guifg=#BCBCAC
+    hi default VmenuDesc guifg=#465967
+    hi default VmenuSepLine guifg=#393B3F
+    hi default VmenuGroupName guifg=#5d5e60
+    hi default VmenuLeftBorder guifg=#323232
+    hi default VmenuLeftBorderSelect guibg=#2E436E guifg=#323232
+    hi default VmenuInactive guifg=#4D5360
+    hi default VmenuHotkey gui=underline guifg=#BEC0C6
+    hi default VmenuSelectedHotkey gui=underline guibg=#2E436E guifg=#BEC0C6
+    hi default VmenuInactiveHotKey gui=underline guifg=#4D5360
+    hi default VmenuScrollbar guibg=#4D4D4F guifg=#4D4D4F
+    hi default VmenuDocWindowScrollbar guibg=#67676A guifg=#67676A " thumb highlight
+    hi default VmenuDocWindow guifg=#BEC0C6 guibg=#565656
 endif
 
 

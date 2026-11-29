@@ -47,7 +47,8 @@ Version:	0.3.0
     6.9 g:vmenu_display_group_name...................|vmenu_display_group_name|
     6.10 g:vmenu_log_appender_type....................|vmenu_log_appender_type|
     6.11 g:vmenu_colorscheme................................|vmenu_colorscheme|
-7. vmenu Changelog............................................|vmenu-changelog|
+7. Customizing Highlight Groups.........................|vmenu-custom-highlight|
+8. vmenu Changelog............................................|vmenu-changelog|
 
 ==============================================================================
 1. Introduction                                                    *vmenu-intro*
@@ -515,7 +516,42 @@ Set the colorscheme of vmenu.
 
 
 ==============================================================================
-7. vmenu Changelog					                           *vmenu-changelog*
+7. Customizing Highlight Groups                         *vmenu-custom-highlight*
+----------------------------------------
+
+You can customize vmenu's colors by defining the following highlight groups
+in your vimrc/init.vim BEFORE loading the plugin.
+
+Available highlight groups: ~
+
+    VmenuBg                 Background color of the menu window
+    VmenuSelect             Highlight of the selected item
+    VmenuDesc               Description text color of the item
+    VmenuSepLine            Separator line color
+    VmenuGroupName          Group name color on separator line.
+                            only effected when "g:vmenu_display_group_name=1"
+
+    VmenuLeftBorder         Left border color.
+                            only effective when "g:vmenu_enable_left_border=1"
+
+    VmenuLeftBorderSelect   Left border color of selected item.
+                            only effective when "g:vmenu_enable_left_border=1"
+
+    VmenuInactive           Inactive item text color
+    VmenuHotkey             Hotkey (shortcut) text color
+    VmenuSelectedHotkey     Hotkey color of selected item
+    VmenuInactiveHotKey     Hotkey color of inactive item
+    VmenuScrollbar          Scrollbar color (context menu)
+    VmenuDocWindowScrollbar The scrollbar of DocWindow
+    VmenuDocWindow          Highlight of DocWindow
+
+Example:
+>
+    hi VmenuBg guifg=#ffffff guibg=#1a1a2e
+
+
+==============================================================================
+8. vmenu Changelog					                           *vmenu-changelog*
 
 see README.md in root directory of the plugin.
 
