@@ -171,7 +171,7 @@ if s:colorscheme == 'light'
     hi! VmenuLeftBorder guifg=#c2c2c2
     hi! VmenuLeftBorderSelect guibg=#000000 guifg=#c2c2c2
     hi! VmenuInactive guifg=#b3afaf
-    hi! VmenuHotkey1 gui=underline guifg=#000000
+    hi! VmenuHotkey gui=underline guifg=#000000
     hi! VmenuSelectedHotkey gui=underline guibg=#000000 guifg=#cccccc
     hi! VmenuInactiveHotKey gui=underline guifg=#b3afaf
     hi! VmenuScrollbar guibg=#4D4D4F guifg=#4D4D4F
@@ -186,7 +186,7 @@ else
     hi! VmenuLeftBorder guifg=#323232
     hi! VmenuLeftBorderSelect guibg=#2E436E guifg=#323232
     hi! VmenuInactive guifg=#4D5360
-    hi! VmenuHotkey1 gui=underline guifg=#BEC0C6
+    hi! VmenuHotkey gui=underline guifg=#BEC0C6
     hi! VmenuSelectedHotkey gui=underline guibg=#2E436E guifg=#BEC0C6
     hi! VmenuInactiveHotKey gui=underline guifg=#4D5360
     hi! VmenuScrollbar guibg=#4D4D4F guifg=#4D4D4F
@@ -856,7 +856,7 @@ function! s:ContextWindow.__renderHighlight(offset)
 
         " hot key
         if curItem.hotKeyPos != -1
-            call add(curItem.syntaxRegionList, ["VmenuHotkey1", curItem.hotKeyPos, curItem.hotKeyPos + 1])
+            call add(curItem.syntaxRegionList, ["VmenuHotkey", curItem.hotKeyPos, curItem.hotKeyPos + 1])
         endif
 
         " seperator line
@@ -1122,7 +1122,7 @@ function! s:TopMenuWindow.__renderHighlight(offset)
             continue
         endif
         let startX = self.__getStartColumnNrByIndex(index) + self.topMenuItemList[index].hotKeyPos
-        call win.syntax_region("VmenuHotkey1", startX, 0, startX + 1, 0)
+        call win.syntax_region("VmenuHotkey", startX, 0, startX + 1, 0)
     endfor
 
     let syntaxRegionList = []
