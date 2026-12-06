@@ -49,6 +49,11 @@ just have some ideas want to try, start over seems easier and tempting
 - [x] new option "g:vmenu_enable_markdown_syntax_in_doc_window"
 - [x] The left border can be enabled independently by setting "g:vmenu_enable_left_border"
 - [x] Group name can be displayed in the separator line by setting "g:vmenu_display_group_name"
+- [x] DocWindow max_width option — Users can configure the maximum width of the documentation window.
+- [x] vmenu inspector — A debugging tool has been added to inspect vmenu's internal state.
+- [x] Standalone DocWindow — The documentation window can now be used independently outside of vmenu.
+- [x] Light colorscheme — A new built-in light theme has been added.
+- [x] Custom colorscheme support — Users can now define their own colorscheme for vmenu.
 
 ## NOTE
 * This plugin may changes radically, use with caution
